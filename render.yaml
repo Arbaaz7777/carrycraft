@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: carrycraft-bag-store
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover everyday bags, totes, backpacks and travel essentials at CarryCraft.">
+  <title>CarryCraft — Bags for Every Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Complimentary shipping on orders over ₹1,999</div>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">C</span> carrycraft<span class="brand-dot">.</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#shop">Shop</a><a href="#shop">Shop</a><a href="#custom-order">Custom orders</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="cartToggle" aria-label="Open shopping cart">Bag <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+        <h1>Carry what<br><em>moves you.</em></h1>
+        <p class="hero-description">Thoughtful bags for busy mornings, spontaneous weekends and everywhere in between.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> Designed for your everyday</div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1100&q=85" alt="Elegant handbag in warm neutral tones">
+        <div class="image-label"><span>01 / 04</span><strong>Made to go places.</strong></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>01</strong><span>Everyday function</span></div>
+      <div><strong>02</strong><span>Considered details</span></div>
+      <div><strong>03</strong><span>Made for your pace</span></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR EVERYDAY</p><h2>The collection<span>.</span></h2></div>
+        <p>Good design. Great company.<br>Wherever you're headed.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All bags</button>
+        <button class="filter" data-category="Tote">Totes</button>
+        <button class="filter" data-category="Handbag">Handbags</button>
+        <button class="filter" data-category="Backpack">Backpacks</button>
+        <button class="filter" data-category="Travel">Travel</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+
+    <section class="custom-section" id="custom-order">
+      <div class="custom-copy">
+        <p class="eyebrow">YOUR IDEA, OUR CRAFT</p>
+        <h2>Dream it.<br><em>We'll make it.</em></h2>
+        <p>Need a particular size, colour, fabric or design? Tell us what you have in mind. We make bags to order for individuals, teams and businesses.</p>
+        <ul class="custom-points">
+          <li>Choose your style, material and colour</li>
+          <li>Personalised sizes, prints and details</li>
+          <li>Single pieces and bulk enquiries welcome</li>
+        </ul>
+      </div>
+      <form class="custom-form" id="customOrderForm">
+        <h3>Request a custom bag</h3>
+        <p class="form-intro">Share a few details and we'll help shape your idea.</p>
+        <div class="form-row">
+          <label>Your name<input name="name" required placeholder="Name"></label>
+          <label>Phone / WhatsApp<input name="phone" required type="tel" placeholder="+91 98765 43210"></label>
+        </div>
+        <div class="form-row">
+          <label>Bag type
+            <select name="bagType" required>
+              <option value="">Select bag type</option>
+              <option>Handbag / Purse</option><option>Tote / Shopper</option>
+              <option>Sling / Shoulder bag</option><option>Backpack / School bag</option>
+              <option>Laptop / Office bag</option><option>Travel / Duffel bag</option>
+              <option>Sports / Gym bag</option><option>Wallet / Pouch</option>
+              <option>Corporate / Promotional bag</option><option>Other / My own design</option>
+            </select>
+          </label>
+          <label>Quantity<input name="quantity" type="number" min="1" value="1" required></label>
+        </div>
+        <div class="form-row">
+          <label>Preferred material<input name="material" placeholder="e.g. leather, canvas, nylon"></label>
+          <label>Colour<input name="colour" placeholder="e.g. black, beige, custom"></label>
+        </div>
+        <label>Size / dimensions<textarea name="dimensions" rows="2" placeholder="Tell us the approximate height, width and depth"></textarea></label>
+        <label>Describe your design<textarea name="details" rows="4" required placeholder="Share the design, pockets, logo, printing or any special requirements..."></textarea></label>
+        <button class="button button-dark custom-submit" type="submit">Send custom enquiry <span>↗</span></button>
+        <small class="form-note">This opens WhatsApp with your enquiry ready to send. No payment is taken here.</small>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=85" alt="Neutral everyday handbag"></div>
+      <div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Less fuss.<br><em>More living.</em></h2><p>CarryCraft is a sample bag boutique built around one simple idea: the right bag makes every day feel a little more put together. Explore versatile shapes, useful details and timeless-inspired styles.</p><a href="#shop" class="text-link">Find your carry <span>↗</span></a></div>
+    </section>
+
+    <section class="newsletter" id="contact">
+      <p class="eyebrow">STAY IN THE LOOP</p><h2>A good thing<br>is worth carrying on.</h2>
+      <p>Have a question or want to know more about a product?</p>
+      <a class="button button-light" href="mailto:hello@carrycraft.example">Get in touch <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span> carrycraft<span class="brand-dot">.</span></a><span>© 2026 CarryCraft. Demo storefront.</span><a href="#shop">Back to top ↑</a></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-header"><h3>Your bag <span id="drawerCount">(0)</span></h3><button id="cartClose" aria-label="Close cart">✕</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is waiting for something lovely.</p></div>
+    <div class="cart-footer"><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-dark checkout-button" id="checkoutButton">Continue to checkout</button><small>Demo only — checkout and payments are not connected.</small></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
